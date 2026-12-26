@@ -1,0 +1,6 @@
+scenario,label,n,total_reserve_vs_actual,mack_inside,mack_actual_above,mack_actual_below,boot_inside,boot_actual_above,boot_actual_below,mack_inside_se
+stable,Stable: nothing changes,2000,0.007637158208256611,0.8435,0.082,0.0745,0.8705,0.0695,0.06,0.008124276890899274
+lumpy,Rare huge claims,2000,0.01210526580999427,0.816,0.1145,0.0695,0.814,0.105,0.081,0.008664409962599878
+speed_up,Claims paid 15% faster in last 3 years,2000,0.2937529538749106,0.422,0.0005,0.5775,0.4345,0.0005,0.565,0.011043459602859967
+slow_down,Claims paid 15% slower in last 3 years,2000,-0.23987977578710906,0.317,0.683,0.0,0.3695,0.6305,0.0,0.010404590333117398
+inflation,Inflation jumps to 10% after reserve date,2000,-0.1663632106453432,0.533,0.4595,0.0075,0.569,0.427,0.004,0.011155962531310331

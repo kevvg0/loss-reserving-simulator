@@ -1,0 +1,16 @@
+{
+  "n_years": 10,
+  "claims_per_year": 400,
+  "growth": 0.03,
+  "mean_severity": 10000,
+  "severity_cv": 2.0,
+  "inflation": 0.03,
+  "settlement_rate": [0.25, 0.35, 0.35, 0.35, 0.35, 0.35, 0.40, 0.45, 0.50, 1.0],
+  "scenarios": {
+    "stable":    {"label": "Stable: nothing changes"},
+    "lumpy":     {"label": "Rare huge claims", "severity_cv": 6.0},
+    "speed_up":  {"label": "Claims paid 15% faster in last 3 years", "settle_factor": 1.15, "settle_from": 8},
+    "slow_down": {"label": "Claims paid 15% slower in last 3 years", "settle_factor": 0.85, "settle_from": 8},
+    "inflation": {"label": "Inflation jumps to 10% after reserve date", "future_inflation": 0.10}
+  }
+}
